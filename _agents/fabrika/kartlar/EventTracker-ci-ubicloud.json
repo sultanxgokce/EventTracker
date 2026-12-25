@@ -16,8 +16,13 @@
   "sultan": true,
   "kanit_nerede": "",
   "oda": "code",
-  "durum": "acik",
-  "gecmis": [],
+  "durum": "bitti",
+  "gecmis": [
+    {
+      "zaman": "2026-11-10T11:06:00+03:00",
+      "olay": "bitti"
+    }
+  ],
   "canli_gerekir": false,
   "canli_sebep": "",
   "kapsam_uyarilari": [],
@@ -52,6 +57,11 @@
       "zaman": "2026-11-10T10:53:21+03:00",
       "olay": "goz",
       "sonuc": "yazıldı"
+    },
+    {
+      "zaman": "2026-11-10T11:06:01+03:00",
+      "olay": "bitti",
+      "sonuc": "yazıldı"
     }
   ],
   "sultan_kararlari": [
@@ -65,5 +75,24 @@
       "yazildi": "2026-11-10T10:53:14+03:00",
       "zaman_kaynagi": "yazim"
     }
-  ]
+  ],
+  "canli_kanit": "yok",
+  "bitis": "2026-11-10T11:06:00+03:00",
+  "pr": "8",
+  "puan": {
+    "kod": 5,
+    "dogru": "E",
+    "tur": 2
+  },
+  "kanit_var": true,
+  "birlestirme_karari": {
+    "karar_veren": "reis",
+    "reis": "BENNÂ",
+    "pr": "8",
+    "zaman": "2026-11-10T11:06:00+03:00",
+    "dayanak": "tur 2 5/E",
+    "kanit": "var",
+    "izin": "basla",
+    "gerekce": null
+  }
 }
